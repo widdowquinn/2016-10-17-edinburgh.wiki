@@ -72,4 +72,15 @@
 
 ## Red stickies
 
-* 
+* A bit more time would be helpful
+* Great! Would like to learn about rebase & forking too
+* Had no idea what was going on most of the time
+* Possibly a bit slow. Some exercises for (unclear) fork
+* Might be helpful to be using the updated version of Git, but only a small thing
+* Could have been maybe a little better prepared for different versions of git
+* Lots of (unclear) during exercises
+* I would expect more plugs close to tables in a programming workshop
+* Would have liked to hear about branches in better detail
+* Go more slow
+* More exercises?
+* Can't think of anything
