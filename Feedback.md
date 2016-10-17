@@ -46,3 +46,30 @@
 * Not easy to follow example
 * Table setup too difficult to see screen
 * More exercises would be better
+
+# Git
+
+## Green stickies
+
+* Collaborative work is fun
+* Generally very good
+* The pace was good with detailed explanation and useful examples
+* Well explained and could follow the core ideas easily
+* Amazing! Well prepared & clear & excellent to get us doing it ourselves
+* Really good! Very easy to follow and informative. No real criticisms.
+* Interactive lesson - work on computer and listen
+* Easy to follow step-by-step demonstrations & given enough time to try to resolve difficulties
+* Worked well as an introduction. Suggest it for anyone who just use git without knowing what's going on
+* Great lecturing style. Fun and informative. PS: great lunch!
+* Understandable and plenty of support
+* Seems useful
+* Thank you very much - very beneficial
+* Very clear in explanation
+* Very well and clearly structured - thank you!
+* Good demonstrations
+* Enjoyed the branch extension
+* All great!
+
+## Red stickies
+
+* 
